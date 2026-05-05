@@ -1,0 +1,39 @@
+{
+    "aliev": {
+        "username": "aliev",
+        "password": "$2b$08$n5V9zsxynFh.E2Iba0AO3ukTrLaJ5k6dPX7aDeNsG5S70ebbjzUTa",
+        "language": null,
+        "created_at": null,
+        "contacts": []
+    },
+    "maksim": {
+        "username": "maksim",
+        "password": "$2b$08$t0BpBl7jiQtUMAS5m32WXuwYN8JR.tXpf7yA.jLgceBuuVACXtNF2",
+        "language": null,
+        "created_at": null,
+        "contacts": []
+    },
+    "opa": {
+        "username": "opa",
+        "password": "$2b$08$xTusl.C5hoKQg/GuXxvWv.lRrG4r5Su3wt.TeuOtZcAC24kJoBMOC",
+        "language": "en",
+        "created_at": "2026-03-31 18:43:07.519609",
+        "contacts": []
+    },
+    "jasur": {
+        "username": "jasur",
+        "password": "$2b$08$qtG9wRFrupn3L5OFLb3h7OpGAgpodTdp1hngCvRagiqeB5YKCWD4G",
+        "language": "en",
+        "created_at": "2026-03-31 19:26:05.559975",
+        "contacts": [
+            "opa"
+        ]
+    },
+    "vova": {
+        "username": "vova",
+        "password": "$2b$08$rCMMQBge.8wNZ0BLgngPuOSgb37VzrJIi4a3tsQrtlj/bISKVaKaG",
+        "language": "en",
+        "created_at": "2026-04-04 18:12:19.061410",
+        "contacts": []
+    }
+}

@@ -1,0 +1,50 @@
+{
+    "jasur_opa": {
+        "chat_id": "jasur_opa",
+        "users": [
+            "jasur",
+            "opa"
+        ],
+        "messages": [
+            {
+                "sender": "jasur",
+                "receiver": "opa",
+                "message": "aloo",
+                "created_at": "2026-04-02 19:00:21.976611"
+            },
+            {
+                "sender": "jasur",
+                "receiver": "opa",
+                "message": "hello",
+                "created_at": "2026-04-02 19:00:42.191532"
+            }
+        ]
+    },
+    "jasur_vova": {
+        "chat_id": "jasur_vova",
+        "users": [
+            "jasur",
+            "vova"
+        ],
+        "messages": [
+            {
+                "sender": "jasur",
+                "receiver": "vova",
+                "message": "hello",
+                "created_at": "2026-04-04 18:16:18.474942"
+            },
+            {
+                "sender": "vova",
+                "receiver": "jasur",
+                "message": "HI",
+                "created_at": "2026-04-04 18:17:02.552005"
+            },
+            {
+                "sender": "vova",
+                "receiver": "jasur",
+                "message": "Welcome to the message file",
+                "created_at": "2026-04-04 18:35:09.165991"
+            }
+        ]
+    }
+}
